@@ -1,7 +1,7 @@
 #  SWE573-Rohat_Vural Research wiki!
 ### In this page you will see a document of what have been learned during the researches.
 
-### Usefull Git Commands###
+### ###Usefull Git Commands###
 * mkdir                                         // create a new directory
 * cd                                            //change the curent directory
 * git clone http:dsaşkdla                       //clone a project from the link to the current directory
