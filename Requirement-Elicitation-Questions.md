@@ -16,12 +16,12 @@ In this page you will sea preapered questions in order to understand requirement
 
 ### Understanding functional requirements
 
-1)What kind of data will be analyzed? Image ? Text ?
-2)What will be amount of data that will be analyzed ?
-3)Are we going to store collected data ? How long ?
-4)Are we going to do Classification ?
-5)If we are going to analyz texts, are we going to use ML/NLP techniques ?
-6)How analyzed data will be visualized ?
+1) What kind of data will be analyzed? Image ? Text ?
+2) What will be amount of data that will be analyzed ?
+3) Are we going to store collected data ? How long ?
+4) Are we going to do Classification ?
+5) If we are going to analyz texts, are we going to use ML/NLP techniques ?
+6) How analyzed data will be visualized ?
 
   
 
