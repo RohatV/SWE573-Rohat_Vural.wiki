@@ -35,7 +35,7 @@
 
 ### 1.2.4. Deleting Stored Data
 * 1.2.4.1. A data can be deleted by only user who stored it.
-* User should be able to chose deleting data with choosing keywords and twitted time period.
+* 1.2.4.2. User should be able to chose deleting data with choosing keywords and twitted time period.
 
 ## 1.3. Output-Visualization
 * 1.3.1. On the output page there should be a dashboard.
