@@ -1,2 +1,2 @@
 Home page
-![](https://ibb.co/ctRpJNZ)
+![](https://ibb.co/ctRpJNZ.png)
