@@ -2,14 +2,19 @@
 
 ***
 
-[![image](https://www.linkpicture.com/q/homepage_1.png)](https://www.linkpicture.com/view.php?img=LPic5fb3c97adda39242507968)
+![](https://github.com/RohatV/SWE573-Rohat_Vural/blob/main/home_page.png?raw=true)
 
-# Sign-up
+# Sign-up-page
 
-[![image](https://www.linkpicture.com/q/sign-up.png)](https://www.linkpicture.com/view.php?img=LPic5fb3cac85fe061207017630)
+![](https://github.com/RohatV/SWE573-Rohat_Vural/blob/main/sign_up_page.png?raw=true)
 
 ***
 
 # User-Home-page
 
-[![image](https://www.linkpicture.com/q/user-s-home-page.png)](https://www.linkpicture.com/view.php?img=LPic5fb3cb6dc0e091454980243)
+![](https://github.com/RohatV/SWE573-Rohat_Vural/blob/main/users_home_page.png?raw=true)
+
+# Fetch-History-page
+![](https://github.com/RohatV/SWE573-Rohat_Vural/blob/main/history_page.png?raw=true)
+
+***
