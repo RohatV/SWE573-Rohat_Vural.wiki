@@ -14,8 +14,9 @@ python manage.py runserver 0:8000 // 0 is shortcut of 0.0.0.0, you can change it
 Control+C close the server
 
 ## Startapp
-
+python manage.py startapp appname // start an app with a given app name,  there can be more than one app in a single project.  
 
 ## Migrate
 python manage.py makemigration // Use this when you make changes in models, it add that changes in migration  
 pyton manage.py migrate// create database based on migrations
+
