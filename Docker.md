@@ -10,17 +10,31 @@ https://stackoverflow.com/questions/34471074/cannot-connect-to-the-docker-daemon
 
 * docker build -t hello-world -f Dockerfile .
 
+* docker run -it -p 80:8888 twhisper
+
+* docker run -it -d -p 80:8888 twhisper // runs in bacground
+
 * sudo service docker status
 
 * sudo systemctl enable --now docker
 
 * sudo usermod -aG docker rohat
 
+* touch Dockerfile
+
 * docker images
+
+* docker image rm id(id or name)
+
+* docker ps -a
 
 * docker run -it hello-world
 
 * docker stop containerid
 
 * docker rm containerid
+### tutorial ###
+[https://www.codingforentrepreneurs.com/blog/django-on-docker-a-simple-introduction](https://www.codingforentrepreneurs.com/blog/django-on-docker-a-simple-introduction)
+
+
 
