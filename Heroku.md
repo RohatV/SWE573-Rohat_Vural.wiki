@@ -8,7 +8,7 @@
 
 * heroku container:login
 
-*heroku addons:create heroku-postgresql:hobby-dev -a twhisper // heroku's free database
+* heroku addons:create heroku-postgresql:hobby-dev -a twhisper // heroku's free database
 
 * heroku container:push web -a twhisper
 
